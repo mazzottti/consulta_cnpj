@@ -1,0 +1,12 @@
+# Binários
+*.exe
+dist/
+documentos/
+# CSVs 
+*.csv
+
+# Instruções do assistente
+CLAUDE.md
+
+# Diretório do assistente
+.claude/
